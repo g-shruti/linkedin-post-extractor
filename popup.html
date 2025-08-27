@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; padding: 10px; width: 320px; }
+    textarea { width: 100%; height: 120px; }
+    pre { white-space: pre-wrap; background: #f0f0f0; padding: 8px; border-radius: 6px; max-height: 200px; overflow: auto; }
+    button { margin-top: 10px; padding: 6px 12px; }
+  </style>
+</head>
+<body>
+  <h3>LinkedIn Post Extractor</h3>
+  <textarea id="urls" placeholder="Paste LinkedIn post URLs here, one per line"></textarea>
+  <button id="extract">Extract Posts</button>
+  <h4>Results:</h4>
+  <pre id="output"></pre>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+

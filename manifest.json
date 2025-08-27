@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Post Extractor",
+  "version": "1.0",
+  "description": "Extracts text content from LinkedIn posts.",
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": ["https://www.linkedin.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }
+}
